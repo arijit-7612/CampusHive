@@ -19,7 +19,7 @@ React.js, Node.js, Express.js, MongoDB, CSS3, Socket.IO, JWT, Google OAuth
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/Geeteshgit/CampusHive.git
+   git clone https://github.com/arijit-7612/CampusHive.git
    cd CampusHive
 
 2. **Backend Setup**
@@ -56,6 +56,3 @@ React.js, Node.js, Express.js, MongoDB, CSS3, Socket.IO, JWT, Google OAuth
    ```bash
    npm run dev
 
-## Contact
-
-Created by Geetesh Dalal – feel free to reach out!
